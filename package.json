@@ -1,16 +1,16 @@
 {
   "name": "clockwork",
-    "version": "1.0.0",
-    "description": "Steampunk clockwork pinball table with brass gears, springs, pendulums, and escapements",
-    "main": "src/main.js",
-    "scripts": {
-      "build": "node src/main.js",
-      "run-gate": "npm run build && npm run build",
-      "kit-check": "echo 'KIT CHECK NOT AVAILABLE'",
-      "test": "node src/main.js"
-    },
-    "keywords": ["pinball", "steampunk", "game"],
-    "author": "glmsp",
-    "license": "MIT",
-    "type": "commonjs"
+  "version": "1.0.0",
+  "description": "Steampunk clockwork pinball table with brass gears, springs, pendulums, and escapements",
+  "main": "src/main.js",
+  "scripts": {
+    "build": "node src/main.js && node src/generateScreenshots.js",
+    "run-gate": "npm run build && npm run build",
+    "kit-check": "echo 'KIT CHECK NOT AVAILABLE IN THIS BUILDER'",
+    "test": "node src/main.js && node src/generateScreenshots.js"
+  },
+  "keywords": ["pinball", "steampunk", "game"],
+  "author": "glmsp",
+  "license": "MIT",
+  "type": "commonjs"
 }
