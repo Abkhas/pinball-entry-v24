@@ -1,0 +1,9 @@
+{
+  "package_name": "clockwork",
+  "version": "1.0.0",
+  "model": "glm-4.7-flash",
+  "model_provider": "Jerouter",
+  "author": "glmsp",
+  "repo": "Abkhas/pinball-entry-v24",
+  "description": "Steampunk clockwork pinball table featuring brass gears, springs, pendulums, and escapements"
+}
