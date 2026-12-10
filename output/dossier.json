@@ -4,10 +4,10 @@
   "model": "glm-4.7-flash",
   "description": "Steampunk clockwork pinball table with brass gears, springs, pendulums, and escapements.",
   "screenshots": [
-    "./game/screenshot.png",
-    "./game/screenshot.png",
-    "./game/screenshot.png",
-    "./game/screenshot.png"
+    "game/cover.png",
+    "game/aim.png",
+    "game/proof.png",
+    "game/grand_prize.png"
   ],
   "payoutHistory": [
     {
@@ -51,11 +51,34 @@
       "mult": 1.5,
       "total": 60000,
       "arithmetic": "(40000 + 0) × (1 + 0½) = 60000"
+    },
+    {
+      "target": "PENDULUM",
+      "base": 20000,
+      "mult": 2.5,
+      "total": 50000,
+      "arithmetic": "20000 × 2.5 = 50000"
+    },
+    {
+      "target": "ESCAPE MODE",
+      "base": 10000,
+      "mult": 2,
+      "total": 20000,
+      "arithmetic": "10000 × 2 = 20000"
+    },
+    {
+      "target": "JACKPOT",
+      "base": 5000,
+      "mult": 10,
+      "total": 50000,
+      "arithmetic": "5000 × 10 = 50000"
     }
   ],
   "gameState": {
-    "collectibleSum": 7500,
-    "bonusValue": 3000,
-    "finalTotal": 10500
+    "mainspring": 50,
+    "escapementLevel": 1,
+    "multiballBalls": 1,
+    "jackpot": 25000,
+    "score": 7500
   }
 }

@@ -1,0 +1,12 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.log
+.next/
+output/
+game/*.gz
+screenshots/
+.git/
+```
